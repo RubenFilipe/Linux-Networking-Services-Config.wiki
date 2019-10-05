@@ -1,36 +1,7 @@
-Welcome to the Linux-Networking-Services-Config wiki!
+## Mastering SSH on Red Hat 7
 
-## Web Servers
-* Apache
-
-## Databases Service
-* MySQL
-* MariaDB
-
-## DNS Services
-* Bind
-* PowerDNS
-
-## Proxy Servers
-Squid
-
-## Authentication Services
-* LDAP
-
-
-Samba
-NFS
-
-SMTP
-
-iSCSI
-NTP
-
-SELinux
-
-IPSec
-
-## SSH Server
+* Install
+* Setup / Hardening
 * Remote Tunnel
 * Local Tunnel
 * Dynamic Tunnel
